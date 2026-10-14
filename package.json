@@ -1,0 +1,20 @@
+{
+  "name": "app_pages",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Public pages for the Mood Indigo app (privacy policy, account deletion), served by the app backend",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.4"
+  }
+}
