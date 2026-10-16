@@ -5,9 +5,10 @@ export default function PrivacyPolicy() {
       <p className="muted">Effective date: 27 September 2026</p>
 
       <p>
-        This policy explains how the Mood Indigo app (package <code>com.moodindigo.app</code>), operated by
-        Mood Indigo, the cultural festival of IIT Bombay ("we", "us"), collects, uses and protects your
-        information.
+        This policy explains how the Mood Indigo app, operated by Mood Indigo, the cultural festival of IIT
+        Bombay ("we", "us"), collects, uses and protects your information. It applies to both versions of the
+        app: the Android app (package <code>com.moodindigo.app</code>) on Google Play and the iOS app (bundle
+        ID <code>org.moodi.app.moodiApp</code>) on the Apple App Store.
       </p>
 
       <h2>Information we collect</h2>
@@ -25,8 +26,10 @@ export default function PrivacyPolicy() {
           <strong>Location:</strong> with your permission, your device's precise and approximate location while
           you use the app. We use it for the festival map, finding nearby places, event check-in, occupancy
           features and nearby event notifications, and we store your most recent location on our servers. You
-          can deny or revoke location permission at any time in your device settings; the rest of the app keeps
-          working.
+          can deny or revoke location permission at any time in your device settings (Android: Settings → Apps;
+          iPhone: Settings → Mood Indigo → Location); the rest of the app keeps working. If you allow "always"
+          location access, the app also updates your latest location in the background to keep nearby event
+          notifications fresh. We never use location for advertising or sell it.
         </li>
         <li>
           <strong>Content you post:</strong> community posts, place suggestions and any photos you upload.
@@ -36,8 +39,9 @@ export default function PrivacyPolicy() {
           leaderboard rank.
         </li>
         <li>
-          <strong>Device information:</strong> a push notification token so we can send you festival
-          announcements.
+          <strong>Device information:</strong> a push notification token (delivered through Firebase Cloud
+          Messaging on Android and the Apple Push Notification service on iOS) so we can send you festival
+          announcements. You can turn notifications off at any time in your device settings.
         </li>
         <li>
           <strong>Camera:</strong> used only to scan QR codes inside the app. Camera images are not stored or
@@ -52,12 +56,15 @@ export default function PrivacyPolicy() {
         <li>To send you notifications about events and announcements.</li>
         <li>To prevent fraud, spam and abuse.</li>
       </ul>
-      <p>We do not show ads, and we do not sell your personal information.</p>
+      <p>
+        We do not show ads, we do not sell your personal information, and we do not use it to track you across
+        other companies' apps or websites.
+      </p>
 
       <h2>Service providers</h2>
       <p>We share data only with providers that help us run the app, and only for that purpose:</p>
       <ul>
-        <li><strong>Google Firebase:</strong> sign-in and push notifications.</li>
+        <li><strong>Google Firebase:</strong> sign-in and push notifications (on iOS, via Apple's push service).</li>
         <li><strong>Amazon Web Services (SES):</strong> sending login code emails.</li>
         <li><strong>Cloudinary:</strong> storing images you upload.</li>
         <li><strong>DigitalOcean:</strong> hosting our servers and database.</li>
@@ -80,9 +87,10 @@ export default function PrivacyPolicy() {
 
       <h2>Data retention and deletion</h2>
       <p>
-        We keep your account data while your account is active. You can delete your account at any time from{" "}
-        <strong>Profile → Delete account</strong> in the app. Your account is removed from the app immediately,
-        and the remaining backup copy of your profile is permanently erased within 30 days. See{" "}
+        We keep your account data while your account is active. You can delete your account at any time, on both
+        Android and iOS, from <strong>Profile → Delete account</strong> in the app. Your account is removed
+        from the app immediately, and the remaining backup copy of your profile is permanently erased within 30
+        days. See{" "}
         <a href="/delete-account">Delete your account</a> for details, including how to request deletion
         without the app.
       </p>

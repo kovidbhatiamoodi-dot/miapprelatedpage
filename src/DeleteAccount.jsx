@@ -10,7 +10,8 @@ export default function DeleteAccount() {
     <article>
       <h1>Delete your Mood Indigo app account</h1>
       <p className="muted">
-        App: Mood Indigo (<code>com.moodindigo.app</code>) · Developer: Mood Indigo, IIT Bombay
+        App: Mood Indigo — Android (<code>com.moodindigo.app</code>) and iOS (<code>org.moodi.app.moodiApp</code>) ·
+        Developer: Mood Indigo, IIT Bombay
       </p>
 
       <h2>Delete from the app</h2>
@@ -19,7 +20,7 @@ export default function DeleteAccount() {
         <li>Go to the <strong>Profile</strong> tab.</li>
         <li>Tap <strong>Delete account</strong> and confirm.</li>
       </ol>
-      <p>Your account is deleted immediately and you are signed out.</p>
+      <p>The steps are the same on Android and iPhone. Your account is deleted immediately and you are signed out.</p>
 
       <h2>Don't have the app anymore?</h2>
       <p>
