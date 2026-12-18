@@ -1,11 +1,14 @@
 import { useEffect } from "react";
 import PrivacyPolicy from "./PrivacyPolicy.jsx";
 import DeleteAccount from "./DeleteAccount.jsx";
+import MapLink from "./MapLink.jsx";
 
-// Two static pages, so a pathname check is enough — no router needed.
+// A few static pages, so a pathname check is enough — no router needed.
 const PAGES = {
   "/privacy": { title: "Privacy Policy", Component: PrivacyPolicy },
   "/delete-account": { title: "Delete Your Account", Component: DeleteAccount },
+  // Venue QR code; opens the app directly when it is installed.
+  "/map": { title: "Map", Component: MapLink },
 };
 
 export default function App() {

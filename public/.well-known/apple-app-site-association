@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["F3AF78L8YT.org.moodi.app.moodiApp"],
+        "appID": "F3AF78L8YT.org.moodi.app.moodiApp",
+        "components": [{ "/": "/map", "comment": "Venue map QR opens the app on the Map tab" }],
+        "paths": ["/map"]
+      }
+    ]
+  }
+}

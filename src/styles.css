@@ -105,6 +105,14 @@ code {
   border-radius: 999px;
 }
 
+.button.secondary {
+  background: transparent;
+  color: var(--fg);
+  border: 1px solid var(--line);
+}
+
+.store-links { display: flex; flex-wrap: wrap; gap: 10px; }
+
 .site-footer {
   padding-top: 20px;
   padding-bottom: 40px;

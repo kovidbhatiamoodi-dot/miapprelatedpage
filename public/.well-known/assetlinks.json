@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.moodindigo.app",
+      "sha256_cert_fingerprints": [
+        "72:42:5F:ED:FF:0A:1C:4B:52:5F:78:68:15:C3:C2:89:E5:08:33:2B:1E:DF:F6:0C:80:48:72:69:97:F0:6C:E2"
+      ]
+    }
+  }
+]
